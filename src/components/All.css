@@ -1,0 +1,161 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0d1117;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+}
+
+.container {
+  width: 100%;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Navbar */
+
+.navbar {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.logo {
+  font-size: 2.5rem;
+  color: #ffcb05;
+}
+
+.search {
+  width: 300px;
+  padding: 12px 15px;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  background-color: #161b22;
+  color: white;
+  font-size: 1rem;
+}
+
+.search::placeholder {
+  color: gray;
+}
+
+/* Grid */
+
+.pokemon-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+/* Card */
+
+.card {
+  background-color: #161b22;
+  border-radius: 20px;
+  padding: 20px;
+  transition: 0.3s ease;
+  box-shadow: 0px 0px 10px rgba(255, 255, 255, 0.05);
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+/* Image */
+
+.pokemon-image {
+  width: 180px;
+  height: 180px;
+  object-fit: contain;
+  display: block;
+  margin: auto;
+}
+
+/* Name */
+
+.pokemon-name {
+  text-align: center;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  font-size: 1.7rem;
+  color: #ffcb05;
+}
+
+/* Types */
+
+.types {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.type {
+  background-color: #ffcb05;
+  color: black;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+/* Details */
+
+.details {
+  margin-bottom: 20px;
+}
+
+.details p {
+  margin-bottom: 8px;
+  color: #d1d5db;
+}
+
+.details span {
+  color: white;
+  font-weight: bold;
+}
+
+/* Stats */
+
+.stats {
+  margin-top: 10px;
+}
+
+.stat-name {
+  margin-bottom: 5px;
+  font-size: 0.9rem;
+}
+
+/* Progress Bar */
+
+.progress-bar {
+  width: 100%;
+  height: 10px;
+  background-color: #2d333b;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  background-color: #ffcb05;
+  border-radius: 10px;
+}
+
+/* Loading */
+
+.loading {
+  text-align: center;
+  margin-top: 100px;
+  color: #ffcb05;
+}
