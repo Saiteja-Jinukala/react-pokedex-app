@@ -25,7 +25,7 @@ A responsive Pokédex web application built using React and PokeAPI.
 
 ---
 
-## Screenshots
+## Screenshot
 
 ![Home page](./src/assets/Home.png)
 
